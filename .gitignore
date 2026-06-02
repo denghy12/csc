@@ -1,0 +1,17 @@
+.idea/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+CSC/logs/
+CSC/checkpoints/
+CSC/checkpoint*/
+CSC/src/datasets/
+CSC/src/pretrained_tresnet/*.pth
+
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.pth
